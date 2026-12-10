@@ -31,7 +31,7 @@ interface ScoutRow {
 // filters them out so genuinely small tokens surface.
 const STABLE_SYMBOLS = new Set([
   'usdt', 'usdc', 'dai', 'usds', 'usd1', 'usdg', 'usde', 'fdusd', 'tusd', 'usdp', 'pyusd',
-  'usdd', 'susd', 'usdx', 'gusd', 'eurc', 'lusd', 'frax', 'crvusd', 'usdtb', 'deusd', 'sofid',
+  'usdd', 'susd', 'usdx', 'gusd', 'eurc', 'eurcv', 'usda', 'usdgo', 'lusd', 'frax', 'crvusd', 'usdtb', 'deusd', 'sofid',
   'wbtc', 'cbbtc', 'weth', 'weeth', 'steth', 'jitosol', 'msol', 'bsol',
 ]);
 
