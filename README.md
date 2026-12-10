@@ -8,7 +8,7 @@ Paste a ticker or a Solana mint address and get a **due-diligence memo where eve
 
 ## Live demo
 
-- **App:** <https://longtail-scout.vercel.app> _(deployed on Vercel; update this link if the deployment URL differs)_
+- **App:** <https://danzzkeceh4-bit.github.io/longtail-scout/> _(deployed on GitHub Pages from the `gh-pages` branch)_
 - **Demo video:** [`demo/demo.mp4`](demo/demo.mp4) (≤ 3 min, no audio, captioned)
 
 ## Screenshots
